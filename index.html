@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusConnect - Student Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>🎓 CampusConnect</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#files">Student Files</a>
+            <a href="#issues">Report Issues</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Welcome to CampusConnect</h1>
+        <p>Your college, your files, your voice.</p>
+        <p>Manage your academic documents and report college issues easily.</p>
+    </section>
+
+    <section class="container">
+        <h2>Student Dashboard</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>📁 Student Files</h3>
+                <p>Upload and manage your academic documents.</p>
+                <a href="#files">Open Files</a>
+            </div>
+
+            <div class="card">
+                <h3>⚠️ Report Issues</h3>
+                <p>Report classroom, laboratory and college problems.</p>
+                <a href="#issues">Report Now</a>
+            </div>
+
+            <div class="card">
+                <h3>📢 Notices</h3>
+                <p>Stay updated with college announcements.</p>
+                <a href="#notices">View Notices</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="container" id="files">
+        <h2>Student File Management</h2>
+        <p>Upload your assignments, notes and academic documents.</p>
+
+        <input type="file" id="fileInput">
+        <button onclick="uploadFile()">Upload File</button>
+
+        <h3>Uploaded Files</h3>
+        <ul id="fileList"></ul>
+    </section>
+
+    <section class="container" id="issues">
+        <h2>Report a College Issue</h2>
+
+        <form id="issueForm">
+            <input type="text" id="studentName"
+                placeholder="Enter your name" required>
+
+            <select id="issueType" required>
+                <option value="">Select Issue Category</option>
+                <option>Classroom</option>
+                <option>Laboratory</option>
+                <option>Wi-Fi Problem</option>
+                <option>Library</option>
+                <option>Infrastructure</option>
+                <option>Other</option>
+            </select>
+
+            <textarea id="issueDescription"
+                placeholder="Describe your issue"
+                required></textarea>
+
+            <button type="submit">Submit Issue</button>
+        </form>
+
+        <h3>My Reported Issues</h3>
+        <ul id="issueList"></ul>
+    </section>
+
+    <section class="container" id="notices">
+        <h2>College Notices</h2>
+        <div class="notice">
+            <h3>📢 Assignment Submission</h3>
+            <p>Students should submit assignments before the deadline.</p>
+        </div>
+
+        <div class="notice">
+            <h3>📢 College Announcement</h3>
+            <p>Check this section regularly for important updates.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 CampusConnect | Student Portal</p>
+        <p>Developed by Venu Kanapala</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
